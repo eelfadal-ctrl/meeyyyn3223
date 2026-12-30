@@ -181,6 +181,97 @@ proxies:
       path: "/proxyip=ProxyIP.DE.CMLiussss.net?ed=2560"
       headers:
         Host: edgetunnel.fatmiii.eu.cc
+  - name: "fatmi33 38.54.59.70 🇪🇬"
+    type: vless
+    server: 104.18.37.127
+    port: 443
+    uuid: 43d3c567-dfed-43cf-86ec-795ab239e5e2
+    network: ws
+    tls: true
+    skip-cert-verify: true
+    servername: qqq3.fatmi33333.eu.cc
+    ws-opts:
+      path: "/proxyip=38.54.59.70?ed=2560"
+      headers:
+        Host: qqq3.fatmi33333.eu.cc
+  - name: "fatmi33 193.17.180.221 🇺🇸"
+    type: vless
+    server: 104.18.37.127
+    port: 443
+    uuid: 43d3c567-dfed-43cf-86ec-795ab239e5e2
+    network: ws
+    tls: true
+    skip-cert-verify: true
+    servername: qqq3.fatmi33333.eu.cc
+    ws-opts:
+      path: "/proxyip=193.17.180.221?ed=2560"
+      headers:
+        Host: qqq3.fatmi33333.eu.cc
+  - name: "eelfadal 193.17.180.221 🇺🇸"
+    type: vless
+    server: 104.18.37.127
+    port: 443
+    uuid: d3ca2521-e4e2-4ca9-8776-8981dce94145
+    network: ws
+    tls: true
+    skip-cert-verify: true
+    servername: edgetunnel.fatmiii.eu.cc
+    ws-opts:
+      path: "/proxyip=193.17.180.221?ed=2560"
+      headers:
+        Host: edgetunnel.fatmiii.eu.cc
+  - name: "eelfadal 150.241.82.157 🇺🇸"
+    type: vless
+    server: 104.18.37.127
+    port: 443
+    uuid: d3ca2521-e4e2-4ca9-8776-8981dce94145
+    network: ws
+    tls: true
+    skip-cert-verify: true
+    servername: edgetunnel.fatmiii.eu.cc
+    ws-opts:
+      path: "/proxyip=150.241.82.157?ed=2560"
+      headers:
+        Host: edgetunnel.fatmiii.eu.cc
+  - name: "fatmi24 150.241.82.157 🇺🇸"
+    type: vless
+    server: 104.18.37.127
+    port: 443
+    uuid: 4a3aa818-16a9-4bdc-8409-3707c7ca44ed
+    network: ws
+    tls: true
+    skip-cert-verify: true
+    servername: tunnel-3ul.pages.dev
+    ws-opts:
+      path: "/proxyip=150.241.82.157?ed=2560"
+      headers:
+        Host: tunnel-3ul.pages.dev
+  - name: "fatmi33 150.241.82.157 🇺🇸"
+    type: vless
+    server: 104.18.37.127
+    port: 443
+    uuid: 43d3c567-dfed-43cf-86ec-795ab239e5e2
+    network: ws
+    tls: true
+    skip-cert-verify: true
+    servername: qqq3.fatmi33333.eu.cc
+    ws-opts:
+      path: "/proxyip=150.241.82.157?ed=2560"
+      headers:
+        Host: qqq3.fatmi33333.eu.cc
+  - name: "fatmi24 193.17.180.221 🇺🇸"
+    type: vless
+    server: 104.18.37.127
+    port: 443
+    uuid: 4a3aa818-16a9-4bdc-8409-3707c7ca44ed
+    network: ws
+    tls: true
+    skip-cert-verify: true
+    servername: tunnel-3ul.pages.dev
+    ws-opts:
+      path: "/proxyip=193.17.180.221?ed=2560"
+      headers:
+        Host: tunnel-3ul.pages.dev
 
 proxy-groups:
   - name: "Proxy"
@@ -200,6 +291,13 @@ proxy-groups:
       - "fatmi33 USA 🇺🇸"
       - "fatmi24 Germany 🇩🇪"
       - "eelfadal Germany 🇩🇪"
+      - "fatmi33 38.54.59.70 🇪🇬"
+      - "fatmi33 193.17.180.221 🇺🇸"
+      - "eelfadal 193.17.180.221 🇺🇸"
+      - "eelfadal 150.241.82.157 🇺🇸"
+      - "fatmi24 150.241.82.157 🇺🇸"
+      - "fatmi33 150.241.82.157 🇺🇸"
+      - "fatmi24 193.17.180.221 🇺🇸"
 
 rules:
   - MATCH,Proxy
