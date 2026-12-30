@@ -9,9 +9,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: auto-convert-main
+  cancel-in-progress: true
+
 jobs:
   convert:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -23,8 +28,11 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Run conversion script
-        run: python3 convert.py
+      - name: Sync to latest main and run conversion script
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+          python3 convert.py
 
       - name: Commit and push changes
         run: |
@@ -33,7 +41,7 @@ jobs:
           git add clash.yaml
           if git diff --staged --quiet; then
             echo "No changes to commit"
-          else
-            git commit -m "Auto-update clash.yaml [skip ci]"
-            git push --force origin main
+            exit 0
           fi
+          git commit -m "Auto-update clash.yaml [skip ci]"
+          git push origin HEAD:main
